@@ -2,14 +2,16 @@
 <div align="center">
 
   <img src="banner-silvi.gif" width="100%" alt="Silvi's garden" />
+<div align="center">
 
   <h3>✦ what I'm interested in</h3>
 
-  <img src="https://img.shields.io/badge/App_Development-DDE8D5-557A46?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-E8EEDC-557A46?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Database-E4EBDD-557A46?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/App_Development-557A46?style=for-the-badge&labelColor=DDE8D5" />
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-557A46?style=for-the-badge&labelColor=E8EEDC" />
+  <img src="https://img.shields.io/badge/Database-557A46?style=for-the-badge&labelColor=E4EBDD" />
 
-  <br/>
+</div>
+
 
   <h3>✦ tools & technologies</h3>
 
