@@ -19,7 +19,17 @@
 
   **GITHUB STATS**
 
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=silviaiqlma&show_icons=true&hide_border=true&theme=default)
+---
+
+<div align="center">
+
+  <h3>✿ a little progress</h3>
+  <p><i>Every line of code is a step forward.</i></p>
+
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=silviaiqlma&show_icons=true&hide_rank=true&hide_border=true&theme=default" />
+
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=silviaiqlma&layout=compact&hide_border=true&theme=default" />
 
 </div>
+
 
