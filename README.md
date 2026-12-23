@@ -1,4 +1,6 @@
+<div align="center">
 
+  <img src="banner-silvi.gif" width="100%" alt="Silvi's garden" />
 <div align="center">
 
   **MY INTERESTS**
